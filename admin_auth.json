@@ -1,0 +1,9 @@
+{
+  "username": "admin",
+  "password": {
+    "salt": "gV9uEgg/HkfrrxFc6X9Q4A==",
+    "hash": "bS/S1QLrQaJSsfPXyCaIyCw4oNXub3goEkdldjErW6E=",
+    "iterations": 240000
+  },
+  "created": "2026-11-19T21:22:41"
+}
